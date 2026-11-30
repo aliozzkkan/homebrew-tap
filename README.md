@@ -4,7 +4,7 @@
 
 Apple Silicon ve macOS 14 veya üzeri için özelleştirilebilir widgetlar ve Mac araçları.
 
-Güncel kararlı sürüm: **1.1.7**. Apple noter onaylı paket; dashboard açıkken medya kapsülünü gizler, Hide Notch için menü çubuğu arka planı uyarısı ekler ve güvenlik sertleştirmeleri içerir.
+Güncel kararlı sürüm: **2.0.2**. Apple noter onaylı paket; varsayılan Liquid Glass görünümü, çentikte canlı etkinlikler ve widget paketleri içerir. Uygulama kurulduktan sonra kendini Sparkle ile günceller.
 
 ### Kurulum
 
