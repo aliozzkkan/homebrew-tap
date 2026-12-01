@@ -1,6 +1,6 @@
 cask "macmaxxing" do
-  version "2.0.2"
-  sha256 "4b2e432f149db8b7571faf622a60592a609ea305db8d526a97178b57b86b64e4"
+  version "2.0.3"
+  sha256 "62d70c22f1ae5b7d7f77b9b43afe7c9b73f972309e5ff16e3702047461304e7b"
 
   url "https://github.com/aliozzkkan/homebrew-tap/releases/download/v#{version}/MacMaxxing.dmg"
   name "MacMaxxing"
